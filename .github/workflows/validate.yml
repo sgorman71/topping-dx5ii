@@ -1,0 +1,23 @@
+name: Validate build inputs
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: macos-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate build script syntax
+        run: zsh -n build-native-app.sh
+
+      - name: Validate bundled Python sources
+        run: python3 -m compileall -q toppingctl_upstream

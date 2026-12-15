@@ -1,0 +1,15 @@
+dist/
+build/
+.build-venv/
+.venv/
+.venv312/
+.icon-generator
+.Topping.iconset/
+.DS_Store
+__pycache__/
+*.pyc
+
+# Superseded Python/Swift prototypes retained locally for reference.
+NativeMain.swift
+main.py
+setup.py
