@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- Check the native menu bar code for Objective-C syntax errors during build validation (`8098849`).
+
 ## 0.1.0
 
 - Initial native macOS menu-bar application.
