@@ -3,21 +3,21 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleDisplayName</key>
-	<string>DX5iii Native Volume Control</string>
+	<string>Topping DX5 II Volume Control</string>
 	<key>CFBundleExecutable</key>
 	<string>ToppingDX5II</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.seangorman.topping-dx5ii-menubar</string>
 	<key>CFBundleName</key>
-	<string>DX5iii Native Volume Control</string>
+	<string>Topping DX5 II Volume Control</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleIconFile</key>
 	<string>Topping.png</string>
 	<key>CFBundleShortVersionString</key>
-	<string>0.1</string>
+	<string>1.0.0</string>
 	<key>CFBundleVersion</key>
-	<string>0.1</string>
+	<string>1.0.0</string>
 	<key>LSUIElement</key>
 	<true/>
 </dict>

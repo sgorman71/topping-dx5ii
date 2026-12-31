@@ -1,6 +1,8 @@
-# DX5iii Native Volume Control
+# Topping DX5 II Volume Control
 
 [![Validate build inputs](https://github.com/sgorman71/topping-dx5ii/actions/workflows/validate.yml/badge.svg)](https://github.com/sgorman71/topping-dx5ii/actions/workflows/validate.yml)
+
+Version **1.0.0** · [Changelog](CHANGELOG.md)
 
 A macOS menu-bar app for the **Topping DX5 II** USB DAC and headphone amplifier.
 It reads and adjusts the DAC’s hardware volume over USB HID. It works locally
@@ -18,7 +20,7 @@ Screenshots show the app running with mock DAC data.
 - **Mute** sets the DX5 II to **−99 dB**. **Unmute** sets it to **−55 dB**. Both
   actions use fixed hardware levels.
 - **Click the gear** to open Settings. Right-click the speaker icon for **About**,
-  **Settings…**, or **Quit DX5iii Native Volume Control**.
+  **Settings…**, or **Quit Topping DX5 II Volume Control**.
 
 ### Keyboard volume keys
 
@@ -41,6 +43,8 @@ the same keypress, turn off **Super Volume Keys** for the DX5 II in
 SoundSource. [SoundSource volume key guide](https://rogueamoeba.com/support/knowledgebase/?showArticle=SS-SVK)
 
 ## Build and install
+
+If upgrading, quit the previous app before starting this build. The bundle identifier and preference keys are unchanged. Keep only one copy running so keyboard shortcuts reach the intended app.
 
 Use an Apple Silicon Mac with Xcode Command Line Tools and Homebrew. Install
 Homebrew Python 3.12 and the HIDAPI shared library:
@@ -65,8 +69,8 @@ the new bundle from `dist/`. This includes the earlier bundle named
 `Topping DX5 II Native.app`. Your saved settings carry over.
 
 ```zsh
-ditto 'dist/DX5iii Native Volume Control.app' '/Applications/DX5iii Native Volume Control.app'
-open '/Applications/DX5iii Native Volume Control.app'
+ditto 'dist/Topping DX5 II Volume Control.app' '/Applications/Topping DX5 II Volume Control.app'
+open '/Applications/Topping DX5 II Volume Control.app'
 ```
 
 ### macOS permissions
@@ -100,13 +104,15 @@ old app name, add the current bundle from Applications.
 
 ## Credits and licenses
 
-DX5iii Native Volume Control is maintained by [sgorman71](https://github.com/sgorman71).
+Topping DX5 II Volume Control is maintained by [sgorman71](https://github.com/sgorman71).
 The original app and its source are available under the
 [Personal Use License](LICENSE.md). Third-party components have their own
-licenses below. **About DX5iii Native Volume Control** opens the project,
+licenses below. **About Topping DX5 II Volume Control** opens the project,
 this README, and the bundled notices.
 
-![About DX5iii Native Volume Control showing the GitHub and README links, contributor credits, and the license notices button](docs/screenshots/about.png)
+The screenshot below shows an earlier build with the previous display name.
+
+![About window showing the GitHub and README links, contributor credits, and the license notices button](docs/screenshots/about.png)
 
 - [toppingctl](https://github.com/gjcourt/toppingctl) by George Courtsunis
   supplies the Topping USB protocol implementation.

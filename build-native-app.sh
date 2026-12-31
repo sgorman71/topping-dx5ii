@@ -2,7 +2,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
-APP="$ROOT/dist/DX5iii Native Volume Control.app"
+APP="$ROOT/dist/Topping DX5 II Volume Control.app"
 RES="$APP/Contents/Resources"
 BUILD_ENV="${BUILD_ENV:-$ROOT/.build-venv}"
 SITE_PACKAGES="$BUILD_ENV/lib/python3.12/site-packages"
@@ -31,6 +31,8 @@ cp "$SITE_PACKAGES/hid.cpython-312-darwin.so" "$PYLIB/"
 mkdir -p "$RES/toppingctl_upstream"
 cp "$UPSTREAM"/*.py "$RES/toppingctl_upstream/"
 mkdir -p "$RES/Licenses"
+# The bundle keeps the third-party notices beside the project license.
+sed -e 's|(toppingctl_upstream/LICENSE)|(toppingctl-apache-2.0.txt)|g' -e 's|(docs/licenses/|(|g' "$ROOT/LICENSE.md" > "$RES/Licenses/LICENSE.md"
 cp "$UPSTREAM/LICENSE" "$RES/Licenses/toppingctl-apache-2.0.txt"
 cp "$ROOT/docs/licenses/"*.txt "$RES/Licenses/"
 cp "$ROOT/NativeInfo.plist" "$APP/Contents/Info.plist"

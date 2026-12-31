@@ -39,7 +39,7 @@ static NSInteger VolumeKeyStep(void) {
 
 static NSString *ApplicationName(void) {
     return [[NSBundle mainBundle] objectForInfoDictionaryKey:@"CFBundleDisplayName"] ?:
-        @"DX5iii Native Volume Control";
+        @"Topping DX5 II Volume Control";
 }
 
 static NSString *VolumeKeyPermissionName(NSOperatingSystemVersion version) {
