@@ -1,13 +1,18 @@
 # Topping DX5 II Volume Control
 
-[![Validate build inputs](https://github.com/sgorman71/topping-dx5ii/actions/workflows/validate.yml/badge.svg)](https://github.com/sgorman71/topping-dx5ii/actions/workflows/validate.yml)
-
 Version **1.0.0** · [Changelog](CHANGELOG.md)
 
 A macOS menu-bar app for the **Topping DX5 II** USB DAC and headphone amplifier.
 It reads and adjusts the DAC’s hardware volume over USB HID. It works locally
 without a Topping account or web service. Connect one DX5 II over USB for use
 with the app.
+
+<p align="center">
+  <a href="https://github.com/sgorman71/topping-dx5ii/actions/workflows/validate.yml"><img alt="build inputs status" src="https://img.shields.io/github/actions/workflow/status/sgorman71/topping-dx5ii/validate.yml?branch=main&amp;label=build%20inputs"></a>
+  <a href="#build-and-install"><img alt="platform macOS" src="https://img.shields.io/badge/platform-macOS-007ec6"></a>
+  <a href="#build-and-install"><img alt="Python 3.12" src="https://img.shields.io/badge/Python-3.12-007ec6"></a>
+  <a href="LICENSE.md"><img alt="license Personal Use" src="https://img.shields.io/badge/license-Personal%20Use-5555aa"></a>
+</p>
 
 ![Volume popover showing the Topping DX5 II at −53.0 dB with a slider, Mute button, and Settings gear](docs/screenshots/volume.png)
 
